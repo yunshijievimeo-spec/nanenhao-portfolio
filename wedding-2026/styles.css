@@ -14,7 +14,7 @@ html { scroll-behavior: smooth; background: var(--paper); }
 body { margin: 0; color: var(--ink); background: var(--paper); }
 img { display: block; width: 100%; }
 .secret-gate { position: fixed; z-index: 40; inset: 0; display: grid; min-height: 100dvh; padding: max(22px, env(safe-area-inset-top)) 24px 28px; place-items: center; overflow: hidden; background: #601722; transition: opacity .62s ease, visibility 0s linear .62s; }
-.secret-gate::before { position: absolute; inset: -8%; background: url("assets/cover-certificate.jpg") center / cover no-repeat; content: ""; filter: blur(25px) saturate(.55); opacity: .13; transform: scale(1.12); }
+.secret-gate::before { position: absolute; inset: -8%; background: url("assets/couple-mountain.webp") center / cover no-repeat; content: ""; filter: blur(25px) saturate(.55); opacity: .13; transform: scale(1.12); }
 .secret-gate::after { position: absolute; inset: 0; background: linear-gradient(180deg, rgb(78 10 20 / 22%), rgb(78 10 20 / 48%)); content: ""; pointer-events: none; }
 .secret-gate.is-opening { visibility: hidden; opacity: 0; pointer-events: none; }
 .secret-stage { position: relative; z-index: 1; display: flex; width: min(100%, 472px); flex-direction: column; align-items: center; text-align: center; transition: opacity .42s ease, transform .62s ease; }
