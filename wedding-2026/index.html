@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#8f1828" />
+  <meta name="description" content="南恩号与刘秀琴的鸳鸯和鸣婚礼邀请函" />
+  <title>南恩号 &amp; 刘秀琴 | 婚礼邀请</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="intro-active">
+  <audio id="background-music" loop preload="metadata">
+    <source src="assets/i-knew-it-i-knew-you.mp3" type="audio/mpeg" />
+  </audio>
+  <section id="secret-gate" class="secret-gate" role="dialog" aria-modal="true" aria-labelledby="secret-title">
+    <div class="secret-stage">
+      <img class="secret-envelope" src="assets/wedding-envelope-transparent.png" alt="红色中式婚礼信封，饰有囍字与爱心蜡封" />
+      <div class="secret-copy">
+        <h1 id="secret-title">有一件小秘密<br />终于可以告诉你了</h1>
+        <button id="open-invitation" class="secret-open" type="button">
+          拆开这封邀请
+          <span id="heart-burst" class="heart-burst" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <div class="music-control" aria-hidden="true">
+    <span id="music-hint" class="music-hint" aria-live="polite">点击开启音乐</span>
+    <button id="music-toggle" class="music-toggle" type="button" aria-label="开启背景音乐" aria-pressed="false" title="开启背景音乐">
+      <span aria-hidden="true">♪</span>
+    </button>
+  </div>
+  <main inert aria-hidden="true">
+    <section class="hero" aria-label="婚礼邀请封面">
+      <img class="hero-photo" src="assets/cover-certificate.jpg" alt="南恩号与刘秀琴的结婚证" />
+      <div class="hero-shade"></div>
+      <div class="hero-copy reveal">
+        <p class="hero-kicker">2026 南山区 · 鸳鸯和鸣</p>
+        <p class="hero-invite">我们要结婚啦</p>
+        <h1>南恩号 <span>与</span> 刘秀琴</h1>
+        <p class="hero-date">二〇二六年十二月十九日 · 星期六</p>
+      </div>
+      <a class="hero-enter" href="#letter">展开邀请函</a>
+    </section>
+
+    <section id="letter" class="letter section-wrap">
+      <p class="section-mark">INVITATION</p>
+      <h2>把这一日的欢喜<br />分享给最重要的你</h2>
+      <p class="letter-copy">从领证时的心动，到海风里的誓言。我们想邀请你，一起见证这场属于我们的海湾婚礼。</p>
+      <div class="portrait-frame reveal-on-scroll">
+        <img src="assets/couple-certificate.jpg" alt="南恩号与刘秀琴手持结婚证合影" />
+      </div>
+      <p class="signature">南恩号 &amp; 刘秀琴 敬邀</p>
+    </section>
+
+    <section class="place section-wrap">
+      <div class="place-image reveal-on-scroll">
+        <img src="assets/k11-bay.png" alt="深圳市南山区太子湾 K11" />
+      </div>
+      <div class="place-copy">
+        <p class="section-mark">WHERE WE MEET</p>
+        <h2>在山海之间<br />与您相见</h2>
+        <p class="place-name">深圳市南山区太子湾美高梅酒店</p>
+        <p class="place-address">太子湾 K11 · 抵达后请于现场指引处集合</p>
+        <a class="route-button" href="https://uri.amap.com/search?keyword=%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%8D%97%E5%B1%B1%E5%8C%BA%E5%A4%AA%E5%AD%90%E6%B9%BE%E7%BE%8E%E9%AB%98%E6%A2%85%E9%85%92%E5%BA%97&city=%E6%B7%B1%E5%9C%B3" target="_blank" rel="noreferrer">打开导航</a>
+      </div>
+    </section>
+
+    <section class="day-plan section-wrap">
+      <p class="section-mark">THE DAY</p>
+      <h2>这一日的安排</h2>
+      <p class="day-caption">12.19 · SATURDAY</p>
+      <ol class="timeline">
+        <li class="reveal-on-scroll"><time>11:30</time><div><strong>抵达与婚礼前集合</strong><span>请于 11:30 到达现场</span></div></li>
+        <li class="reveal-on-scroll"><time>12:00</time><div><strong>鸳鸯和鸣集体婚礼仪式</strong><span>12:00 至 13:00</span></div></li>
+        <li class="reveal-on-scroll"><time>13:00</time><div><strong>午餐时间</strong><span>我们需参加仪式，亲友可在 K11 自由用餐</span></div></li>
+        <li class="reveal-on-scroll"><time>14:00</time><div><strong>自由拍摄</strong><span>14:00 至 14:30</span></div></li>
+        <li class="reveal-on-scroll"><time>14:30</time><div><strong>海边出圈照</strong><span>14:30 至 15:30</span></div></li>
+        <li class="reveal-on-scroll"><time>16:00</time><div><strong>海上婚礼仪式</strong><span>新人出海成礼，亲友可自由安排</span></div></li>
+        <li class="reveal-on-scroll"><time>18:00</time><div><strong>酒店晚餐</strong><span>返回酒店，与大家一起晚餐相聚</span></div></li>
+      </ol>
+    </section>
+
+    <section id="moments" class="moments" aria-label="我们的片刻">
+      <div class="moment-photo moments-sky"><img src="assets/couple-sky.png" alt="南恩号与刘秀琴在蓝天下相望" /></div>
+      <div class="moment-photo moments-bow"><img src="assets/couple-bow.png" alt="南恩号与刘秀琴牵手鞠躬" /></div>
+      <div class="moment-photo moments-walk"><img src="assets/couple-walk.png" alt="南恩号与刘秀琴牵手前行" /></div>
+      <div class="moment-photo moments-stairs"><img src="assets/couple-stairs.png" alt="南恩号与刘秀琴牵手走在阶梯上" /></div>
+      <p>一起走过的每一步<br />都通往此刻</p>
+    </section>
+
+    <section id="wander" class="wander section-wrap">
+      <div class="wander-copy">
+        <p class="section-mark">A LITTLE WANDER</p>
+        <h2>亲友的<br />海湾午后</h2>
+        <p class="wander-intro">新人出海仪式期间，愿你也循着海风，把下午交给太子湾的艺术、海岸与灯塔。</p>
+        <ol class="bay-stops">
+          <li>
+            <span>01</span>
+            <div><strong>K11 购物艺术中心</strong><p>感受艺术海岸与海风的交织。</p></div>
+          </li>
+          <li>
+            <span>02</span>
+            <div><strong>渔海栈道</strong><p>停靠的渔船仿佛在诉说蛇口记忆。十五夜彩蛋，遇见初升的满月。</p></div>
+          </li>
+          <li>
+            <span>03</span>
+            <div><strong>灯塔纪念台地</strong><p>白色灯塔，是海岸伫立的守望。</p></div>
+          </li>
+        </ol>
+      </div>
+      <div class="wander-images reveal-on-scroll">
+        <img id="route-map" class="route-map" src="assets/coast-route-map-full.png" alt="完整的山海连城骑行攻略地图，串联太子湾 K11 与深圳湾海岸" />
+        <img class="lighthouse" src="assets/sea-lighthouse.png" alt="太子湾海岸边的白色灯塔与海景" />
+        <div id="wander-photos" class="wander-photo-stack">
+          <img class="k11-aerial" src="assets/k11-aerial.png" alt="太子湾 K11 与海湾的航拍景色" />
+          <img class="greenway" src="assets/greenway.png" alt="灯塔旁的海边骑行绿道" />
+        </div>
+        <p class="wander-stack-note">体验南山区专门打造的海边骑行绿道，一直漫游到深圳湾。</p>
+        <figure id="shenzhen-bay-walk" class="shenzhen-bay-walk">
+          <img src="assets/shenzhen-bay-walk.png" alt="从海边绿道漫步至深圳湾，远望深圳城市天际线" />
+          <figcaption>漫步到深圳湾</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="section-mark">WITH LOVE</p>
+      <h2>愿有岁月可回首<br />且以深情共白头</h2>
+      <p>期待在太子湾，与你共赴这一场山海之约。</p>
+      <strong>南恩号 &amp; 刘秀琴</strong>
+      <span>2026.12.19</span>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
