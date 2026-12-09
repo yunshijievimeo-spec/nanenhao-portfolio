@@ -82,11 +82,6 @@ h2 { margin: 14px 0 0; font-size: clamp(30px, 8vw, 40px); line-height: 1.34; let
 .ceremony-note p { margin: 0; font-size: 16px; line-height: 1.95; letter-spacing: .055em; }
 .ceremony-note .ceremony-label { margin-bottom: 15px; color: var(--wine); font-family: "Songti SC", STSong, SimSun, serif; font-size: 16px; letter-spacing: .12em; }
 .ceremony-note p + p { margin-top: 19px; }
-.attendance-confirmation { margin-top: 31px; padding-top: 26px; border-top: 1px solid rgb(80 17 26 / 18%); text-align: center; }
-.attendance-confirmation .attendance-button { border-color: var(--wine); color: #fff9f4; background: var(--wine); box-shadow: 0 8px 20px rgb(80 17 26 / 16%); }
-.attendance-confirmation .attendance-button:hover { background: var(--wine-deep); box-shadow: 0 11px 24px rgb(80 17 26 / 24%); }
-.attendance-confirmation .attendance-button:focus-visible { outline-color: var(--wine); }
-.attendance-confirmation .attendance-note { max-width: 300px; margin: 14px auto 0; color: #596663; font-size: 12px; line-height: 1.75; }
 
 .day-plan { background: #edf3f1; padding-bottom: 95px; }
 .day-caption { margin: 10px 0 38px; color: var(--sea); font-size: 12px; letter-spacing: .15em; }
@@ -139,6 +134,7 @@ h2 { margin: 14px 0 0; font-size: clamp(30px, 8vw, 40px); line-height: 1.34; let
 .attendance-button:hover { background: #fff; box-shadow: 0 11px 24px rgb(55 0 8 / 28%); }
 .attendance-button:active { transform: translateY(1px) scale(.98); }
 .attendance-button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.closing .attendance-note { max-width: 300px; margin: 14px auto 34px; color: rgb(255 249 244 / 74%); font-size: 12px; line-height: 1.75; }
 .closing strong { display: block; font-family: "Songti SC", STSong, serif; font-size: 20px; font-weight: 400; letter-spacing: .12em; }
 .closing span { display: block; margin-top: 16px; color: #f3c9b7; font-size: 11px; letter-spacing: .2em; }
 
