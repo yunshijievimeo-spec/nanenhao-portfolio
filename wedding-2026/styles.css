@@ -79,9 +79,9 @@ h2 { margin: 14px 0 0; font-size: clamp(30px, 8vw, 40px); line-height: 1.34; let
 .route-button:hover { background: var(--wine); color: #fff; }
 .route-button:active { transform: translateY(1px); }
 .ceremony-note { max-width: 410px; margin-top: 34px; padding-top: 24px; border-top: 1px solid rgb(80 17 26 / 18%); color: #596663; }
-.ceremony-note p { margin: 0; font-size: 13px; line-height: 2; letter-spacing: .055em; }
-.ceremony-note .ceremony-label { margin-bottom: 14px; color: var(--wine); font-family: "Songti SC", STSong, SimSun, serif; font-size: 15px; letter-spacing: .12em; }
-.ceremony-note p + p { margin-top: 15px; }
+.ceremony-note p { margin: 0; font-size: 16px; line-height: 1.95; letter-spacing: .055em; }
+.ceremony-note .ceremony-label { margin-bottom: 15px; color: var(--wine); font-family: "Songti SC", STSong, SimSun, serif; font-size: 16px; letter-spacing: .12em; }
+.ceremony-note p + p { margin-top: 19px; }
 
 .day-plan { background: #edf3f1; padding-bottom: 95px; }
 .day-caption { margin: 10px 0 38px; color: var(--sea); font-size: 12px; letter-spacing: .15em; }
