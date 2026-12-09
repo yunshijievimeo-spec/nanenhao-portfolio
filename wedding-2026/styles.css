@@ -130,6 +130,11 @@ h2 { margin: 14px 0 0; font-size: clamp(30px, 8vw, 40px); line-height: 1.34; let
 .closing .section-mark { color: #f3c9b7; }
 .closing h2 { margin-top: 19px; font-size: clamp(29px, 8vw, 40px); }
 .closing p:not(.section-mark) { margin: 25px auto 31px; color: rgb(255 249 244 / 80%); font-size: 14px; letter-spacing: .05em; }
+.attendance-button { display: inline-flex; align-items: center; justify-content: center; min-width: 156px; min-height: 46px; padding: 11px 24px; border: 1px solid rgb(255 249 244 / 74%); color: var(--wine-deep); font-family: "Songti SC", STSong, SimSun, serif; font-size: 15px; letter-spacing: .16em; text-decoration: none; background: #fff7f1; box-shadow: 0 8px 20px rgb(55 0 8 / 18%); transition: transform .2s ease, background .2s ease, box-shadow .2s ease; }
+.attendance-button:hover { background: #fff; box-shadow: 0 11px 24px rgb(55 0 8 / 28%); }
+.attendance-button:active { transform: translateY(1px) scale(.98); }
+.attendance-button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.closing .attendance-note { max-width: 300px; margin: 14px auto 34px; color: rgb(255 249 244 / 74%); font-size: 12px; line-height: 1.75; }
 .closing strong { display: block; font-family: "Songti SC", STSong, serif; font-size: 20px; font-weight: 400; letter-spacing: .12em; }
 .closing span { display: block; margin-top: 16px; color: #f3c9b7; font-size: 11px; letter-spacing: .2em; }
 
